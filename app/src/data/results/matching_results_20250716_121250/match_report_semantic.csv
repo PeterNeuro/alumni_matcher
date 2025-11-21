@@ -1,0 +1,5 @@
+venture_id,venture_name,mentor_id,mentor_name,mentor_company,mentor_position,mentor_industry,mentor_expertise,similarity_score,similarity_rank
+Not_specified,Not specified,Jennifer_Park_TechVentures_Capital,Jennifer Park,TechVentures Capital,Managing Partner,Venture Capital,"Early-stage investing, Technology commercialization, Business development",0.39824885238081376,1
+Not_specified,Not specified,Dr._Sarah_Chen_SolarTech_Ventures,Dr. Sarah Chen,SolarTech Ventures,CTO,Clean Technology,"Solar energy, Renewable technology, Manufacturing scale-up",0.29874998144949205,2
+Not_specified,Not specified,Dr._Michael_Rodriguez_MedTech_Innovations,Dr. Michael Rodriguez,MedTech Innovations,Chief Medical Officer,Healthcare Technology,"Medical imaging, AI in healthcare, Clinical trials",0.2456274131942308,3
+Not_specified,Not specified,Prof._David_Kim_University_Research_Institute,Prof. David Kim,University Research Institute,Professor & Department Head,Academic Research,"Materials science, Nanotechnology, Technology transfer",0.2376616669608765,4

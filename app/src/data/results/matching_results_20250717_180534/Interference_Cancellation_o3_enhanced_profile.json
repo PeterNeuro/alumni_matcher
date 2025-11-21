@@ -1,0 +1,215 @@
+{
+  "metadata": {
+    "venture_name": "Interference Cancellation",
+    "document_type": "alumni_matching_profile",
+    "date_prepared": "2025-07-17",
+    "prepared_by": "o3 Reasoning Model Profile Creator",
+    "analysis_version": "3.0",
+    "processing_model": "o3",
+    "content_length_processed": 20657,
+    "original_content_length": 20657,
+    "reasoning_model_used": true,
+    "source_documents": [
+      "CAC_Paper_-_Interference_Cancellation.docx"
+    ],
+    "document_count": 1,
+    "validation_status": "passed",
+    "o3_reasoning_used": true,
+    "schema_compliance": "alumni_matching_v3"
+  },
+  "one_line_pitch": "Photonics-based real-time RF interference cancellation that works without a reference signal, protecting satellite, defence and emerging 6G networks from jamming and congestion.",
+  "problem_statement": "Modern RF systems suffer increasing and unpredictable interference across crowded spectrum from satellites, 5G/6G and hostile jamming. Existing digital signal-processing or photonic solutions usually need a known sample of the interferer or are bandwidth-limited, leaving mission-critical communications vulnerable.",
+  "solution_overview": "The venture is developing an analogue photonic interference canceller that autonomously identifies and removes unknown interferers across the entire RF spectrum at ultra-low latency. The technology can be delivered as a rack-mount unit for early adopters and, through photonic integration, as a chip-scale module for edge devices such as drones, phones and vehicles.",
+  "technology_summary": {
+    "core_technology": "Analogue photonic radio-frequency interference cancellation platform",
+    "ip_status": "Provisional patent in drafting – 100 % owned by the University of Sydney (40 % student inventor).",
+    "development_stage": "prototype",
+    "trl_level": "~TRL 4–5 (laboratory proof demonstrated; commercial demonstration unit under development)",
+    "key_innovations": [
+      "No prior knowledge of interference required",
+      "Ultra-wide bandwidth via photonics",
+      "Sub-microsecond latency analogue processing",
+      "Scalable to on-chip photonic integration",
+      "Standalone or embedded form factors"
+    ]
+  },
+  "market_opportunity": {
+    "target_market_size": "Secure communications market USD 33.49 B (2024) growing to USD 85.08 B (2032); RF interference cancellation market CAGR 4.7 % 2023-2028.",
+    "target_customers": [
+      "Satellite modem OEMs",
+      "Telecom network operators (5G/6G)",
+      "Defence primes & contractors",
+      "Medical & mining communications providers",
+      "Edge-device makers (drones, autonomous vehicles)"
+    ],
+    "competitive_landscape": "Competitors include DSP-based cancellers (Northrop Grumman, L3Harris, Cobham, Kratos) and photonic solutions (GenXcomm, Kumu Networks, MagiQ). These typically cancel only self-interference or require a reference sample. The venture’s approach cancels unknown signals across wider bandwidths, giving a defensible advantage.",
+    "go_to_market_strategy": "Build rack-mount demo for trials with Optus and defence partners; iterate MVP specs with early customers; progress to miniaturised on-chip product; price on frequency ‘unlock’ tiers; leverage defence grants and strategic pilots.",
+    "revenue_model": "Sale of hardware units or chips with tiered frequency licences; potential IP licensing to OEMs."
+  },
+  "team_composition": {
+    "founders": [
+      {
+        "name": "Nicole Daniel",
+        "role": "Co-founder & CEO",
+        "background": "RF and satellite engineer with 8+ years at Optus; holds NV1 security clearance",
+        "usyd_affiliation": "Staff / PhD student"
+      },
+      {
+        "name": "Dr Suen Xin Chew",
+        "role": "Co-founder & CTO",
+        "background": "Photonics and integrated-circuit design researcher; Harvard collaboration experience",
+        "usyd_affiliation": "Staff"
+      },
+      {
+        "name": "Prof Xiaoke Yi",
+        "role": "Co-founder & Technical Advisor",
+        "background": "Internationally recognised photonics researcher; extensive academic-industry network",
+        "usyd_affiliation": "Faculty"
+      }
+    ],
+    "key_team_gaps": [
+      "Dedicated business development lead",
+      "Manufacturing & supply-chain operations expertise",
+      "Regulatory and certification specialist"
+    ],
+    "advisors": [
+      "Independent director with defence market expertise (candidate identified)"
+    ]
+  },
+  "current_stage": {
+    "funding_status": "Raising A$500 k pre-seed SAFE from University of Sydney Pre-Seed Launch Fund (decision pending) with additional interest from UniSeed, IP Group and defence investors.",
+    "current_runway": "Pre-revenue; runway dependent on closing pre-seed round",
+    "key_milestones_achieved": [
+      "Laboratory proof-of-concept completed",
+      "IP freedom-to-operate review with Optus cleared",
+      "Early investor and customer engagement",
+      "Founders hold required security clearances"
+    ],
+    "upcoming_milestones": [
+      "Incorporate NewCo and execute IP licence",
+      "File provisional patent",
+      "Build rack-mount commercial demo",
+      "Customer trials with Optus and defence users",
+      "Miniaturise to chip-scale prototype",
+      "Secure letters of intent",
+      "Establish manufacturing channels"
+    ],
+    "traction_metrics": [
+      "Strong interest from UniSeed & IP Group (early diligence)",
+      "Engagement with Defence Innovation Network and industry funders"
+    ]
+  },
+  "industry_sectors": [
+    "Defence & Security",
+    "Telecommunications / 6G",
+    "Satellite Communications",
+    "Photonics & Semiconductors",
+    "Secure Communications",
+    "Mining & Resources (comms)",
+    "Medical & Health (wireless devices)"
+  ],
+  "impact_potential": {
+    "impact_thesis": "By ensuring reliable, interference-free wireless links, the technology underpins critical communications for defence, emergency response and future 6G networks while showcasing gender diversity in deep tech entrepreneurship.",
+    "primary_impact_areas": [
+      "Industry, innovation & infrastructure",
+      "Secure & resilient communications",
+      "Gender diversity in STEM"
+    ],
+    "alignment_with_sdgs": [
+      "SDG 9 Industry, Innovation and Infrastructure",
+      "SDG 5 Gender Equality",
+      "SDG 16 Peace, Justice and Strong Institutions"
+    ],
+    "potential_scale_of_impact": "Global deployment across telecom, satellite and defence systems"
+  },
+  "mentorship_needs": {
+    "business_strategy": {
+      "need_level": "high",
+      "specific_areas": [
+        "Defence & telecom go-to-market planning",
+        "Pricing and licensing strategy",
+        "Partnership & channel development"
+      ]
+    },
+    "technical_expertise": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Photonic chip manufacturing",
+        "RF standards compliance & testing",
+        "Hardware productisation at scale"
+      ]
+    },
+    "market_access": {
+      "need_level": "critical",
+      "specific_areas": [
+        "Introductions to satellite OEMs and defence primes",
+        "Access to global telecom operators",
+        "Engagement with photonic foundries"
+      ]
+    },
+    "fundraising": {
+      "need_level": "high",
+      "specific_areas": [
+        "Structuring deep-tech seed rounds",
+        "Accessing non-dilutive grants",
+        "Investor relations"
+      ]
+    },
+    "team_building": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Hiring early commercial team",
+        "Building diverse engineering workforce"
+      ]
+    },
+    "regulatory_compliance": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Export controls & ITAR compliance",
+        "FCC/ACMA RF device certification"
+      ]
+    }
+  },
+  "support_requirements": {
+    "introductions_needed": [
+      "Optus technology teams",
+      "Defence primes (Lockheed Martin, Raytheon, Thales)",
+      "Satellite OEMs (Viasat, Iridium)",
+      "Photonics foundries & packaging houses"
+    ],
+    "resources_needed": [
+      "Access to Sydney Manufacturing Hub for prototyping",
+      "Grant-writing support",
+      "Hardware testing facilities for RF compliance"
+    ],
+    "key_challenges": [
+      "Converting lab prototype to commercial demo",
+      "Securing early adopters & LOIs",
+      "Navigating long defence procurement cycles",
+      "Balancing academic commitments with venture needs"
+    ],
+    "preferred_mentor_attributes": [
+      "Experience scaling deep-tech hardware",
+      "Network in defence or satellite industries",
+      "Familiarity with photonic semicon manufacturing",
+      "Supportive of women-led ventures"
+    ],
+    "mentorship_frequency": "monthly",
+    "mentorship_duration": "medium-term (3-6 months)"
+  },
+  "university_connection": {
+    "connection_type": "research-spinout",
+    "university_resources_utilized": [
+      "Sydney Nano Institute labs",
+      "Sydney Manufacturing Hub",
+      "UAV testing facilities",
+      "Commercialisation Office (Lulu Xe, Shaun Tan)"
+    ],
+    "university_stakeholders": [
+      "Sydney Nano Institute",
+      "USYD Commercialisation Team",
+      "Pre-Seed Launch Fund board"
+    ]
+  },
+  "id": "Interference_Cancellation"
+}

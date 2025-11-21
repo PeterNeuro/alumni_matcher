@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "venture_name": "MedAI Diagnostics",
+    "document_type": "venture_profile", 
+    "date_prepared": "2025-01-15",
+    "prepared_by": "Investment Manager"
+  },
+  "one_line_pitch": "AI-powered medical imaging platform for early cancer detection in primary care settings",
+  "problem_statement": "Cancer detection often happens too late due to limited access to specialized radiologists and expensive imaging equipment",
+  "solution_overview": "Our AI platform analyzes standard medical images to detect early-stage cancers with 95% accuracy, deployable in any clinic with basic imaging equipment",
+  "technology_summary": {
+    "core_technology": "Deep learning computer vision models",
+    "ip_status": "Trade secrets and proprietary algorithms",
+    "development_stage": "Clinical trials phase II",
+    "key_innovations": ["Multi-modal image analysis", "Edge computing deployment", "Regulatory-compliant AI pipeline"]
+  },
+  "market_opportunity": {
+    "target_market_size": "$45B medical imaging market",
+    "target_customers": ["Primary care clinics", "Hospitals", "Telehealth providers"],
+    "competitive_landscape": "Few AI solutions have achieved clinical validation for primary care use",
+    "revenue_model": "SaaS subscription per scan with tiered pricing"
+  }
+}
+

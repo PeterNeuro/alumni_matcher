@@ -1,0 +1,5 @@
+venture_id,venture_name,mentor_id,mentor_name,mentor_company,mentor_position,mentor_industry,mentor_expertise,similarity_score,similarity_rank
+Interference_Cancellation,Interference Cancellation,Jennifer_Park_TechVentures_Capital,Jennifer Park,TechVentures Capital,Managing Partner,Venture Capital,"Early-stage investing, Technology commercialization, Business development",0.3510382694380096,1
+Interference_Cancellation,Interference Cancellation,Dr._Sarah_Chen_SolarTech_Ventures,Dr. Sarah Chen,SolarTech Ventures,CTO,Clean Technology,"Solar energy, Renewable technology, Manufacturing scale-up",0.27146163158713676,2
+Interference_Cancellation,Interference Cancellation,Prof._David_Kim_University_Research_Institute,Prof. David Kim,University Research Institute,Professor & Department Head,Academic Research,"Materials science, Nanotechnology, Technology transfer",0.25263332425033536,3
+Interference_Cancellation,Interference Cancellation,Dr._Michael_Rodriguez_MedTech_Innovations,Dr. Michael Rodriguez,MedTech Innovations,Chief Medical Officer,Healthcare Technology,"Medical imaging, AI in healthcare, Clinical trials",0.2263016618580554,4

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "api/index.py"
+    }
+  ],
+  "env": {
+    "FLASK_ENV": "production",
+    "FLASK_RUN_HOST": "0.0.0.0",
+    "FLASK_RUN_PORT": "8000"
+  },
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 300,
+      "memory": 3008
+    }
+  }
+}

@@ -1,0 +1,169 @@
+
+        <!DOCTYPE html>
+        <html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+        <head>
+            <title>Comprehensive Venture-Mentor Matching Report</title>
+            <script src='https://cdn.jsdelivr.net/npm/chart.js'></script>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; background: #f8f9fa; }
+                h1, h2, h3 { color: #2c3e50; }
+                .downloads, .summary, .section { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #0001; margin-bottom: 24px; padding: 20px; }
+                .downloads ul { list-style: none; padding: 0; }
+                .downloads li { margin-bottom: 8px; }
+                table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #4CAF50; color: white; }
+                .chart-container { width: 100%; max-width: 600px; margin: 32px auto; }
+            </style>
+        
+<!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:_dlc_DocId msdt:dt="string">3CEWKAJ56SRM-1841924160-135257</mso:_dlc_DocId>
+<mso:_dlc_DocIdItemGuid msdt:dt="string">e9272685-16d3-4c63-b3d8-99ecf048632d</mso:_dlc_DocIdItemGuid>
+<mso:_dlc_DocIdUrl msdt:dt="string">https://unisyd.sharepoint.com/sites/RP/_layouts/15/DocIdRedir.aspx?ID=3CEWKAJ56SRM-1841924160-135257, 3CEWKAJ56SRM-1841924160-135257</mso:_dlc_DocIdUrl>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+</head>
+        <body>
+            <h1>Comprehensive Venture-Mentor Matching Report</h1>
+            <div class='downloads'>
+                <h2>Download All Results</h2>
+                <ul>
+                    <li><a href='match_report_semantic.csv' download>Semantic Match Report (CSV)</a></li>
+                    <li><a href='match_report_semantic.xlsx' download>Semantic Match Report (Excel)</a></li>
+                    <li><a href='alignment_results/alignment_results.csv' download>Alignment Results (CSV)</a></li>
+                    <li><a href='alignment_results/alignment_results.xlsx' download>Alignment Results (Excel)</a></li>
+                    <li><a href='alignment_results/alignment_results_with_mentor_info.csv' download>Alignment + Mentor Info (CSV)</a></li>
+                    <li><a href='alignment_results_markdown/' target='_blank'>Individual Venture Reports (Markdown folder)</a></li>
+                </ul>
+            </div>
+            <div class='summary'>
+                <h2>Summary Statistics</h2>
+                <p><strong>Total Matches:</strong> 10</p>
+                <p><strong>Unique Ventures:</strong> 1</p>
+                <p><strong>Unique Mentors:</strong> 10</p>
+                <p><strong>VIM Matches:</strong> 0</p>
+                <p><strong>Average Similarity Score:</strong> 0.320</p>
+            </div>
+            <div class='section'>
+                <h2>Charts & Visualizations</h2>
+                <div class='chart-container'><canvas id='matchesPerVenture'></canvas></div>
+                <div class='chart-container'><canvas id='scoreDist'></canvas></div>
+                <div class='chart-container'><canvas id='mentorIndustries'></canvas></div>
+            </div>
+            <div class='section'>
+                <h2>Top 20 Matches</h2>
+                <table>
+                    <tr>
+                        <th>Venture</th>
+                        <th>Mentor</th>
+                        <th>Company</th>
+                        <th>Overall Fit</th>
+                        <th>Recommendation</th>
+                        <th>VIM</th>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Mark Blum</td>
+                        <td>Cognian Technologies</td>
+                        <td>8</td>
+                        <td>Good Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Vikram Nandagopal</td>
+                        <td>Tpg Telecom</td>
+                        <td>8</td>
+                        <td>Good Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Scott Fletcher</td>
+                        <td>Ymf Investments</td>
+                        <td>6</td>
+                        <td>Moderate Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Tim Kremer</td>
+                        <td>Avaza</td>
+                        <td>3.5</td>
+                        <td>Weak Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Jordan Martenstyn</td>
+                        <td>Bailador Technology Investments</td>
+                        <td>6.75</td>
+                        <td>Moderate Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Hal Ashburner</td>
+                        <td>Angelia-Systems</td>
+                        <td>7</td>
+                        <td>Good Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Chandra Bala</td>
+                        <td>Cambium Bio</td>
+                        <td>3.5</td>
+                        <td>Weak Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Matthew Koertge</td>
+                        <td>Telstra Ventures</td>
+                        <td>7</td>
+                        <td>Moderate Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Harrison Ball</td>
+                        <td>Performl</td>
+                        <td>3.5</td>
+                        <td>Weak Match</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Interference Cancellation</td>
+                        <td>Emily Zhang</td>
+                        <td>Uniden-Australia</td>
+                        <td>6</td>
+                        <td>Moderate Match</td>
+                        <td></td>
+                    </tr>
+                </table>
+            </div>
+        <div class='section'><h2>Venture: Interference Cancellation</h2><table><tr><th>Mentor</th><th>Company</th><th>Fit</th><th>Recommendation</th></tr><tr><td>Mark Blum</td><td>Cognian Technologies</td><td>8</td><td>Good Match</td></tr><tr><td>Vikram Nandagopal</td><td>Tpg Telecom</td><td>8</td><td>Good Match</td></tr><tr><td>Scott Fletcher</td><td>Ymf Investments</td><td>6</td><td>Moderate Match</td></tr><tr><td>Tim Kremer</td><td>Avaza</td><td>3.5</td><td>Weak Match</td></tr><tr><td>Jordan Martenstyn</td><td>Bailador Technology Investments</td><td>6.75</td><td>Moderate Match</td></tr></table></div>
+        <script>
+        const matchesPerVenture = [10];
+        const matchesPerVentureLabels = ['Interference Cancellation'];
+        const scoreDist = [0.3755980959882433, 0.32634885336399605, 0.32286221551651906, 0.3217072768429741, 0.31623569109903904, 0.31401472748135273, 0.31051314180599004, 0.30639315815501755, 0.3054213088567988, 0.3035389707766854];
+        const mentorIndustries = [162, 156, 68, 56, 51, 49, 43, 41, 34, 33, 29, 28, 26, 24, 23, 22, 21, 21, 21, 21, 19, 19, 18, 16, 16, 15, 14, 13, 13, 13, 12, 12, 12, 11, 11, 10, 9, 9, 9, 9, 8, 8, 8, 8, 8, 8, 7, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1];
+        const mentorIndustriesLabels = ['Business Consulting and Services', 'Financial Services', 'Software Development', 'Higher Education', 'IT Services and IT Consulting', 'Non-profit Organizations', 'Real Estate', 'Hospitals and Health Care', 'Investment Management', 'Technology, Information and Internet', 'Advertising Services', 'Law Practice', 'Construction', 'Professional Training and Coaching', 'Education Administration Programs', 'Architecture and Planning', 'Accounting', 'Legal Services', 'Venture Capital and Private Equity Principals', 'Staffing and Recruiting', 'Environmental Services', 'Public Relations and Communications Services', 'Wellness and Fitness Services', 'Research Services', 'Government Administration', 'Human Resources Services', 'Medical Equipment Manufacturing', 'Insurance', 'Retail', 'Non-profit Organization Management', 'Design Services', 'Investment Banking', 'Mental Health Care', 'Events Services', 'Market Research', 'Biotechnology Research', 'Individual and Family Services', 'Media Production', 'Spectator Sports', 'Civic and Social Organizations', 'Public Policy Offices', 'Mining', 'Civil Engineering', 'Manufacturing', 'Health and Human Services', 'Marketing Services', 'Broadcast Media Production and Distribution', 'Health, Wellness & Fitness', 'Primary and Secondary Education', 'Banking', 'Professional Services', 'Hospitality', 'Food and Beverage Services', 'Renewable Energy Semiconductor Manufacturing', 'Performing Arts', 'Information Technology & Services', 'E-Learning Providers', 'Entertainment Providers', 'Education', 'Utilities', 'Think Tanks', 'Wholesale', 'Medical Device', 'Philanthropic Fundraising Services', 'Engineering Services', 'Computer and Network Security', 'Oil and Gas', 'Pharmaceutical Manufacturing', 'Retail Apparel and Fashion', 'Biotechnology', 'Telecommunications', 'Strategic Management Services', 'Information Services', 'Personal Care Product Manufacturing', 'Data Infrastructure and Analytics', 'International Trade and Development', 'Technology, Information and Media', 'Wholesale Building Materials', 'Transportation, Logistics, Supply Chain and Storage', 'Farming', 'Food and Beverage Manufacturing', 'Book and Periodical Publishing', 'Security and Investigations', 'Travel Arrangements', 'Government Relations Services', 'Human Resources', 'Artists and Writers', 'Services for Renewable Energy', 'Medical Practices', 'Education Management', 'Internet Marketplace Platforms', 'Computers and Electronics Manufacturing', 'Retail Health and Personal Care Products', 'Apparel & Fashion', 'Facilities Services', 'Wholesale Import and Export', 'Rail Transportation', 'Research', 'Sports and Recreation Instruction', 'Industrial Machinery Manufacturing', 'Consumer Services', 'Business Intelligence Platforms', 'Services for the Elderly and Disabled', 'International Affairs', 'Packaging and Containers Manufacturing', 'Industry Associations', 'Truck Transportation', '', 'Chemical Manufacturing', 'Renewable Energy Equipment Manufacturing', 'Commercial Real Estate', 'Holding Companies', 'Writing and Editing', 'Funds and Trusts', 'Defense and Space Manufacturing', 'Glass, Ceramics and Concrete Manufacturing', 'Computer Hardware Manufacturing', 'Aviation and Aerospace Component Manufacturing', 'Public Policy', 'Transportation/Trucking/Railroad', 'Sports Teams and Clubs', 'Mobile Gaming Apps', 'Leasing Non-residential Real Estate', 'Physical, Occupational and Speech Therapists', 'Museums, Historical Sites, and Zoos', 'Appliances, Electrical, and Electronics Manufacturing', 'Loan Brokers', 'Robotics Engineering', 'Online Audio and Video Media', 'Space Research and Technology', 'Machinery Manufacturing', 'Renewable Energy Power Generation', 'Urban Transit Services', 'Airlines and Aviation', 'Audio and Video Equipment Manufacturing', 'Textile Manufacturing', 'Photography', 'Technical and Vocational Training', 'Wine & Spirits', 'Alternative Dispute Resolution', 'Food & Beverages', 'Translation and Localization', 'Motor Vehicle Manufacturing', 'Renewables & Environment', 'Electric Power Generation', 'Political Organizations', 'Movies, Videos, and Sound', 'Executive Search Services', 'Law Enforcement', 'Agriculture, Construction, Mining Machinery Manufacturing', 'IT System Custom Software Development', 'Community Services', 'Outsourcing and Offshoring Consulting', 'Climate Technology Product Manufacturing', 'Computer Games', 'Wireless Services', 'Housing and Community Development', 'Executive Offices', 'Building Materials', 'Fine Art', 'Marketing & Advertising', 'Internet Publishing', 'Highway, Street, and Bridge Construction', 'Beverage Manufacturing', 'Sporting Goods Manufacturing', 'Blockchain Services', 'Dentists', 'Outsourcing/Offshoring', 'Retail Pharmacies', 'Consumer Goods', 'Design', 'E-learning'];
+        new Chart(document.getElementById('matchesPerVenture'), {
+            type: 'bar',
+            data: { labels: matchesPerVentureLabels, datasets: [{ label: 'Matches per Venture', data: matchesPerVenture, backgroundColor: '#4CAF50' }] },
+            options: { plugins: { legend: { display: false } } }
+        });
+        new Chart(document.getElementById('scoreDist'), {
+            type: 'histogram',
+            data: { labels: scoreDist, datasets: [{ label: 'Similarity Score Distribution', data: scoreDist, backgroundColor: '#2196F3' }] },
+            options: { plugins: { legend: { display: false } } }
+        });
+        new Chart(document.getElementById('mentorIndustries'), {
+            type: 'pie',
+            data: { labels: mentorIndustriesLabels, datasets: [{ label: 'Mentor Industries', data: mentorIndustries, backgroundColor: ['#4CAF50', '#2196F3', '#FFC107', '#E91E63', '#9C27B0', '#FF5722', '#607D8B'] }] },
+        });
+        </script>
+        </body></html>

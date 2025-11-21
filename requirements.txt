@@ -1,0 +1,12 @@
+flask
+flask-cors
+openai
+pandas
+numpy
+scikit-learn
+jsonschema
+tqdm
+openpyxl
+python-docx
+PyPDF2
+python-magic 

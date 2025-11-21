@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "venture_name": "Novel Anti-Epileptic Drug Candidate (Muneer Ahamed)",
+    "document_type": "alumni_matching_profile",
+    "date_prepared": "2025-07-17",
+    "prepared_by": "o3 Reasoning Model Profile Creator",
+    "analysis_version": "3.0",
+    "processing_model": "o3",
+    "content_length_processed": 2504,
+    "original_content_length": 2504,
+    "reasoning_model_used": true,
+    "source_documents": [
+      "Project_20.docx"
+    ],
+    "document_count": 1,
+    "validation_status": "passed",
+    "o3_reasoning_used": true,
+    "schema_compliance": "alumni_matching_v3"
+  },
+  "one_line_pitch": "Developing a first-in-class anti-epileptic small molecule that shows four-fold greater efficacy than cannabidiol and a superior safety profile to treat drug-resistant epilepsy.",
+  "problem_statement": "Up to 30 % of epilepsy patients are drug-resistant, leaving hundreds of thousands with uncontrolled seizures, serious co-morbidities and reduced quality of life. Current anti-epileptic drugs provide only partial efficacy and often cause adverse side-effects.",
+  "solution_overview": "The venture has discovered and optimised a lead small-molecule compound that demonstrates efficacy across three validated seizure models, delivers strong central nervous system exposure, favourable pharmacokinetics and a well-tolerated safety profile. The asset is positioned for IND-enabling studies with the intention to license or co-develop with a pharmaceutical partner.",
+  "technology_summary": {
+    "core_technology": "Proprietary small-molecule anti-epileptic drug candidate with demonstrated pre-clinical efficacy and favourable pharmacokinetics.",
+    "ip_status": "Several active IP matters are lodged with the University of Sydney commercialisation office.",
+    "development_stage": "prototype",
+    "trl_level": 6,
+    "key_innovations": [
+      "4× improvement in efficacy over cannabidiol (CBD) in three seizure models",
+      "Strong CNS exposure with favourable PK profile",
+      "Well-tolerated safety profile addressing adverse effects seen in current therapies"
+    ]
+  },
+  "market_opportunity": {
+    "target_market_size": "Global epilepsy therapeutics market valued at ~USD11.3 billion in 2024, projected to exceed USD19 billion by 2030.",
+    "target_customers": [
+      "Pharmaceutical companies seeking neurology assets",
+      "Patients with treatment-resistant epilepsy",
+      "Neurologists and epilepsy clinics"
+    ],
+    "competitive_landscape": "Current standards such as valproate, levetiracetam and cannabidiol offer limited efficacy or have safety issues. No existing therapy offers the demonstrated 4-fold efficacy improvement with comparable safety, positioning the compound as a best-in-class alternative.",
+    "go_to_market_strategy": "Out-licensing or co-development with pharma post IND-enabling studies, supported by early-stage investment to fund pre-clinical and Phase I trials.",
+    "revenue_model": "Milestone-based licensing fees, R&D cost sharing and future sales royalties."
+  },
+  "team_composition": {
+    "founders": [
+      {
+        "name": "Dr Muneer Ahamed",
+        "role": "Principal Investigator / Founder",
+        "background": "Medicinal chemist and academic researcher in the School of Pharmacy, Faculty of Medicine and Health.",
+        "usyd_affiliation": "Staff"
+      }
+    ],
+    "key_team_gaps": [
+      "Commercial strategy and deal negotiation",
+      "Financial modelling and valuation",
+      "Regulatory affairs (IND preparation)",
+      "Business development with pharmaceutical partners"
+    ],
+    "advisors": []
+  },
+  "current_stage": {
+    "funding_status": "Academic research funding; seeking external investment for IND-enabling studies.",
+    "current_runway": "Unknown",
+    "key_milestones_achieved": [
+      "Lead compound identified with efficacy in three seizure models",
+      "Demonstrated 4× efficacy over CBD",
+      "Established favourable PK and safety profile",
+      "Technology validated to TRL 6"
+    ],
+    "upcoming_milestones": [
+      "Complete IND-enabling toxicology studies",
+      "File IND application",
+      "Secure licensing or co-development agreement"
+    ],
+    "traction_metrics": [
+      "Validated efficacy in multiple pre-clinical models",
+      "Active IP filings under University of Sydney"
+    ]
+  },
+  "industry_sectors": [
+    "Biotechnology",
+    "Pharmaceuticals",
+    "Healthcare"
+  ],
+  "impact_potential": {
+    "impact_thesis": "Improved seizure control for drug-resistant epilepsy patients will enhance quality of life and reduce healthcare burdens worldwide.",
+    "primary_impact_areas": [
+      "Health & Wellbeing"
+    ],
+    "alignment_with_sdgs": [
+      "SDG 3: Good Health and Well-being"
+    ],
+    "potential_scale_of_impact": "Global patient population with epilepsy, particularly the 30 % who are drug-resistant."
+  },
+  "mentorship_needs": {
+    "business_strategy": {
+      "need_level": "high",
+      "specific_areas": [
+        "Early-stage commercialisation roadmap",
+        "Market valuation and positioning",
+        "Partnering strategy"
+      ]
+    },
+    "technical_expertise": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Clinical trial design",
+        "Translational pharmacology"
+      ]
+    },
+    "market_access": {
+      "need_level": "high",
+      "specific_areas": [
+        "Introductions to neurology-focused pharma companies",
+        "Networking with epilepsy KOLs"
+      ]
+    },
+    "fundraising": {
+      "need_level": "critical",
+      "specific_areas": [
+        "Venture capital for therapeutics",
+        "Grant and philanthropic funding options"
+      ]
+    },
+    "team_building": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Hiring commercial lead",
+        "Securing regulatory consultant"
+      ]
+    },
+    "regulatory_compliance": {
+      "need_level": "high",
+      "specific_areas": [
+        "IND package preparation",
+        "Navigating TGA/FDA requirements"
+      ]
+    }
+  },
+  "support_requirements": {
+    "introductions_needed": [
+      "Pharmaceutical BD executives in neurology",
+      "Regulatory affairs consultants",
+      "Life-science venture investors"
+    ],
+    "resources_needed": [
+      "Funding for IND-enabling studies",
+      "Access to University GMP and pre-clinical facilities"
+    ],
+    "key_challenges": [
+      "Securing capital for costly pre-clinical work",
+      "Understanding valuation and deal structures",
+      "Navigating complex regulatory pathways"
+    ],
+    "preferred_mentor_attributes": [
+      "Previous experience commercialising CNS therapeutics",
+      "Strong pharma network",
+      "Background in financial modelling for biotech"
+    ],
+    "mentorship_frequency": "monthly",
+    "mentorship_duration": "medium-term (3-6 months)"
+  },
+  "university_connection": {
+    "connection_type": "research-spinout",
+    "university_resources_utilized": [
+      "Intellectual Property & Commercialisation Office",
+      "Inventor-Mentor Programme"
+    ],
+    "university_stakeholders": [
+      "Faculty of Medicine and Health",
+      "School of Pharmacy"
+    ]
+  },
+  "id": "Novel_Anti-Epileptic_Drug_Candidate_(Muneer_Ahamed)"
+}

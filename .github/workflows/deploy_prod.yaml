@@ -1,0 +1,88 @@
+name: Deploy project to prod
+
+on:
+  push:
+    branches:
+      - release/prod
+
+permissions:
+  id-token: write
+  contents: read
+  actions: read
+
+jobs:
+
+  set_env:
+    runs-on: ubuntu-latest
+    outputs:
+      aws_target: ${{ steps.aws_target.outputs.aws_target }}
+      app_code: arrd
+      ecr_repo: arrd
+      container_dir: ./app
+      container_base_image: ecr-public/docker/library/python:3.13
+    steps:
+      - name: Get AWS target
+        id: aws_target
+        uses: sydney-uni-ict/dad-github-workflows/.github/actions/aws-branch-target@v10.8
+
+  create_change:
+    needs: [set_env]
+    uses: sydney-uni-ict/dad-github-workflows/.github/workflows/create-change.yaml@v10.8
+    with:
+      app_code: ${{ needs.set_env.outputs.app_code }}
+      target: ${{ needs.set_env.outputs.aws_target }}
+
+  deploy_container_image:
+    needs: [set_env]
+    uses: sydney-uni-ict/dad-github-workflows/.github/workflows/build-aws-registry-image.yaml@v10.8
+    with:
+      app_code: ${{ needs.set_env.outputs.app_code }}
+      target: ${{ needs.set_env.outputs.aws_target }}
+      working_dir: ${{ needs.set_env.outputs.container_dir }}
+      base_image: ${{ needs.set_env.outputs.container_base_image }}
+      target_repo: ${{ needs.set_env.outputs.ecr_repo }}
+      snyk_mode: soft-fail
+
+  infra_terraform_plan:
+    needs: [set_env,deploy_container_image]
+    uses: sydney-uni-ict/dad-github-workflows/.github/workflows/terraform-plan.yaml@v10.8
+    with:
+      app_code: ${{ needs.set_env.outputs.app_code }}
+      target: ${{ needs.set_env.outputs.aws_target }}
+      working_dir: ./tf
+      snyk_mode: soft-fail
+      vault_secrets: |
+        kv/data/dad/${{ needs.set_env.outputs.app_code }}/${{ needs.set_env.outputs.aws_target }}/okta client_id | TF_VAR_okta_client_id ;
+        kv/data/dad/${{ needs.set_env.outputs.app_code }}/${{ needs.set_env.outputs.aws_target }}/okta client_secret | TF_VAR_okta_client_secret ;
+    secrets:
+      tfvars_file: |
+        assume_deployment_role = false
+        registry_image = "${{ needs.deploy_container_image.outputs.registry_uri }}"
+
+  infra_terraform_apply:
+    needs: [set_env,deploy_container_image,infra_terraform_plan]
+    uses: sydney-uni-ict/dad-github-workflows/.github/workflows/terraform-apply.yaml@v10.8
+    with:
+      app_code: ${{ needs.set_env.outputs.app_code }}
+      target: ${{ needs.set_env.outputs.aws_target }}
+      working_dir: ./tf
+      tfplan_artifact_name: ${{ needs.infra_terraform_plan.outputs.terraform_plan_artifact_name }}
+      vault_secrets: |
+        kv/data/dad/${{ needs.set_env.outputs.app_code }}/${{ needs.set_env.outputs.aws_target }}/okta client_id | TF_VAR_okta_client_id ;
+        kv/data/dad/${{ needs.set_env.outputs.app_code }}/${{ needs.set_env.outputs.aws_target }}/okta client_secret | TF_VAR_okta_client_secret ;
+    secrets:
+      tfvars_file: |
+        assume_deployment_role = false
+        registry_image = "${{ needs.deploy_container_image.outputs.registry_uri }}"
+
+  close_change:
+    needs: [set_env,create_change,deploy_container_image,infra_terraform_plan,infra_terraform_apply]
+    if: ${{ always() && contains(needs.create_change.outputs.change_number,'CHG') }}
+    uses: sydney-uni-ict/dad-github-workflows/.github/workflows/close-change.yaml@v10.8
+    with:
+      change_id: ${{ needs.create_change.outputs.change_id }}
+      change_number: ${{ needs.create_change.outputs.change_number }}
+      dependency_jobs: ${{ toJSON(needs) }}
+      exclude_jobs: create_change
+      app_code: ${{ needs.set_env.outputs.app_code }}
+      target: ${{ needs.set_env.outputs.aws_target }}

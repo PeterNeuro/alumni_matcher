@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "venture_name": "CO₂-Sequestered Concrete Structures",
+    "document_type": "alumni_matching_profile",
+    "date_prepared": "2025-07-17",
+    "prepared_by": "o3 Reasoning Model Profile Creator",
+    "analysis_version": "3.0",
+    "processing_model": "o3",
+    "content_length_processed": 1708,
+    "original_content_length": 1708,
+    "reasoning_model_used": true,
+    "source_documents": [
+      "Project_15.docx"
+    ],
+    "document_count": 1,
+    "validation_status": "passed",
+    "o3_reasoning_used": true,
+    "schema_compliance": "alumni_matching_v3"
+  },
+  "one_line_pitch": "Nanomaterial-enhanced concrete blocks and 3D-printed structures that actively capture and store CO₂, enabling net-zero construction.",
+  "problem_statement": "The global concrete industry is one of the largest industrial sources of carbon emissions, lacking scalable, cost-effective solutions to reduce its embodied CO₂.",
+  "solution_overview": "The venture is developing a nanomaterial additive for concrete that increases CO₂ uptake during the carbonation process and continues to absorb CO₂ directly from the air. The additive can be incorporated into conventional or 3D-printed concrete products, demonstrated through pilot structures on the University of Sydney campus.",
+  "technology_summary": {
+    "core_technology": "Proprietary nanomaterial additive integrated into concrete mixtures to enhance CO₂ sequestration, compatible with large-format 3D concrete printing.",
+    "ip_status": "unknown",
+    "development_stage": "proof of concept",
+    "trl_level": 4,
+    "key_innovations": [
+      "Nanomaterial formulation that accelerates and increases CO₂ uptake during curing",
+      "Integration of the additive with 3D-printed concrete manufacturing",
+      "Application within Sydney Nano Living Lab as a real-world pilot"
+    ]
+  },
+  "market_opportunity": {
+    "target_market_size": "Multi-billion-dollar global concrete and construction materials market (exact sizing not yet quantified)",
+    "target_customers": [
+      "Concrete manufacturers",
+      "Pre-cast concrete product suppliers",
+      "3D concrete printing companies",
+      "Sustainable construction and infrastructure developers"
+    ],
+    "competitive_landscape": "Competitive market with several emerging carbon-negative concrete solutions; differentiation hinges on higher CO₂ capture capacity and compatibility with 3D printing.",
+    "go_to_market_strategy": "Initial niche applications via partnership with Luyten 3D to supply additive for sustainable 3D-printed structures, followed by licensing or direct supply to concrete producers.",
+    "revenue_model": "Sale or licensing of additive formulation; potential project-based revenues for customised 3D-printed net-zero structures."
+  },
+  "team_composition": {
+    "founders": [
+      {
+        "name": "Dr Shaikh Nayeem Faisal",
+        "role": "Lead Researcher / Founder",
+        "background": "Staff member, Faculty of Engineering (Biomedical Engineering), experienced researcher with moderate commercial exposure",
+        "usyd_affiliation": "Staff"
+      }
+    ],
+    "key_team_gaps": [
+      "Commercial lead with construction materials market experience",
+      "Business development and sales",
+      "Regulatory/compliance expertise for building materials standards"
+    ],
+    "advisors": [
+      "University of Sydney Commercialisation Office",
+      "Luyten 3D (industry partner)"
+    ]
+  },
+  "current_stage": {
+    "funding_status": "Pre-seed; seeking funding for scale-up and market entry",
+    "current_runway": "unknown",
+    "key_milestones_achieved": [
+      "Formulated CO₂-sequestering nanomaterial additive",
+      "Validated concept at TRL-4 in laboratory",
+      "Secured partnership with Luyten 3D",
+      "Commenced 3D-printed pilot structures on USyd campus"
+    ],
+    "upcoming_milestones": [
+      "Complete pilot installation within Sydney Nano Living Lab",
+      "Validate CO₂ capture performance in real-world conditions",
+      "Secure first commercial pilot with external customer",
+      "Raise seed investment for scale-up"
+    ],
+    "traction_metrics": [
+      "Partnership agreement with Luyten 3D",
+      "Ongoing discussions with USyd Commercialisation Office"
+    ]
+  },
+  "industry_sectors": [
+    "Construction & Building Materials",
+    "Clean Technology",
+    "Environmental Services",
+    "Advanced Manufacturing"
+  ],
+  "impact_potential": {
+    "impact_thesis": "By embedding permanent CO₂ sequestration into one of the world’s most widely used construction materials, the technology can materially lower global greenhouse-gas emissions and accelerate the transition to net-zero buildings.",
+    "primary_impact_areas": [
+      "Climate change mitigation",
+      "Sustainable infrastructure"
+    ],
+    "alignment_with_sdgs": [
+      "SDG 9 Industry, Innovation and Infrastructure",
+      "SDG 11 Sustainable Cities and Communities",
+      "SDG 13 Climate Action"
+    ],
+    "potential_scale_of_impact": "Gigatonne-scale CO₂ reduction potential if adopted across mainstream concrete production."
+  },
+  "mentorship_needs": {
+    "business_strategy": {
+      "need_level": "critical",
+      "specific_areas": [
+        "Commercialisation roadmap",
+        "Product–market fit for initial niche",
+        "Pricing and licensing models"
+      ]
+    },
+    "technical_expertise": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Scale-up of nanomaterial production",
+        "Concrete standards testing",
+        "Lifecycle CO₂ accounting"
+      ]
+    },
+    "market_access": {
+      "need_level": "high",
+      "specific_areas": [
+        "Introductions to concrete manufacturers",
+        "Partnerships with green infrastructure projects"
+      ]
+    },
+    "fundraising": {
+      "need_level": "high",
+      "specific_areas": [
+        "Preparing for seed round",
+        "Non-dilutive grants for cleantech",
+        "Investor pitching"
+      ]
+    },
+    "team_building": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Hiring commercial talent",
+        "Equity structuring for early employees"
+      ]
+    },
+    "regulatory_compliance": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Building codes and material certification",
+        "Health & safety regulations for additives"
+      ]
+    }
+  },
+  "support_requirements": {
+    "introductions_needed": [
+      "Major concrete and cement producers",
+      "Construction materials investors",
+      "Government sustainability grant bodies"
+    ],
+    "resources_needed": [
+      "Market research on carbon-negative concrete",
+      "Access to large-scale materials testing facilities",
+      "Guidance on IP protection strategy"
+    ],
+    "key_challenges": [
+      "Articulating unique value in a competitive market",
+      "Advancing from TRL-4 to industry acceptance",
+      "Securing capital for pilot manufacturing"
+    ],
+    "preferred_mentor_attributes": [
+      "Experience commercialising construction materials",
+      "Network in building and infrastructure sectors",
+      "Understanding of cleantech investment landscape"
+    ],
+    "mentorship_frequency": "monthly",
+    "mentorship_duration": "medium-term (3-6 months)"
+  },
+  "university_connection": {
+    "connection_type": "research-spinout",
+    "university_resources_utilized": [
+      "Sydney Nano Living Lab",
+      "University of Sydney Commercialisation Office",
+      "Campus pilot sites"
+    ],
+    "university_stakeholders": [
+      "Faculty of Engineering",
+      "Sydney Nano Institute"
+    ]
+  },
+  "id": "CO₂-Sequestered_Concrete_Structures"
+}

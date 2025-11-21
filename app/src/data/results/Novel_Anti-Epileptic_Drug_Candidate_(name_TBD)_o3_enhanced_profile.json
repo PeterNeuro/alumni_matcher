@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "venture_name": "Novel Anti-Epileptic Drug Candidate (name TBD)",
+    "document_type": "alumni_matching_profile",
+    "date_prepared": "2025-07-17",
+    "prepared_by": "o3 Reasoning Model Profile Creator",
+    "analysis_version": "3.0",
+    "processing_model": "o3",
+    "content_length_processed": 2504,
+    "original_content_length": 2504,
+    "reasoning_model_used": true,
+    "source_documents": [
+      "Project_20.docx"
+    ],
+    "document_count": 1,
+    "validation_status": "passed",
+    "o3_reasoning_used": true,
+    "schema_compliance": "alumni_matching_v3"
+  },
+  "one_line_pitch": "Developing a first-in-class anti-epileptic small-molecule that delivers four-fold better efficacy than cannabidiol and targets drug-resistant epilepsy patients.",
+  "problem_statement": "Up to 30 % of epilepsy patients experience drug-resistant seizures and suffer reduced quality of life because current medications offer only partial control and may cause significant adverse effects.",
+  "solution_overview": "A lead small-molecule compound with demonstrated efficacy across three validated seizure models, strong CNS exposure, favourable pharmacokinetics and a well-tolerated safety profile, positioned for IND-enabling studies and subsequent clinical development.",
+  "technology_summary": {
+    "core_technology": "Novel small-molecule anti-epileptic drug candidate discovered and optimised in-house.",
+    "ip_status": "Several active IP matters are being managed by the University.",
+    "development_stage": "proof of concept",
+    "trl_level": 6,
+    "key_innovations": [
+      "Four-fold improvement in seizure control versus cannabidiol (CBD)",
+      "Strong central nervous system exposure with favourable pharmacokinetics",
+      "Well-tolerated safety profile in pre-clinical studies"
+    ]
+  },
+  "market_opportunity": {
+    "target_market_size": "Global epilepsy drug market valued at ~USD 11.3 billion in 2024, projected to exceed USD 19 billion by 2030.",
+    "target_customers": [
+      "Pharmaceutical companies seeking novel epilepsy assets",
+      "Patients with drug-resistant epilepsy",
+      "Neurologists and epilepsy specialists"
+    ],
+    "competitive_landscape": "Current anti-epileptic drugs and CBD-based therapies provide only partial efficacy and have significant side-effects; few new mechanisms of action are in late-stage pipelines, leaving a gap for effective, well-tolerated treatments.",
+    "go_to_market_strategy": "Out-licence or co-develop the asset with a pharmaceutical partner after IND-enabling studies; secure early-stage investment to fund clinical trials.",
+    "revenue_model": "Milestone payments and royalties from licensing agreements with pharmaceutical partners."
+  },
+  "team_composition": {
+    "founders": [
+      {
+        "name": "Dr Muneer Ahamed",
+        "role": "Principal Investigator / Lead Chemist",
+        "background": "Medicinal chemist with expertise in small-molecule drug discovery; staff member in the Faculty of Medicine and Health, School of Pharmacy.",
+        "usyd_affiliation": "Staff"
+      }
+    ],
+    "key_team_gaps": [
+      "Business development / commercial lead",
+      "Regulatory affairs and clinical development expertise",
+      "Financial management",
+      "Executive leadership (CEO/COO)"
+    ],
+    "advisors": []
+  },
+  "current_stage": {
+    "funding_status": "Internal research funding; seeking external licensing or investment.",
+    "current_runway": "Unknown",
+    "key_milestones_achieved": [
+      "Lead compound identified and optimised",
+      "Efficacy demonstrated in three validated seizure models",
+      "Pre-clinical pharmacokinetics and safety data generated",
+      "Technology assessed at TRL 6"
+    ],
+    "upcoming_milestones": [
+      "Complete IND-enabling toxicology studies",
+      "Secure licensing partner or seed investment",
+      "File IND/CTA and initiate Phase I clinical trial"
+    ],
+    "traction_metrics": [
+      "4× improvement over CBD in seizure models",
+      "Well-tolerated safety and strong CNS exposure in pre-clinical studies"
+    ]
+  },
+  "industry_sectors": [
+    "Biotechnology",
+    "Pharmaceuticals",
+    "Healthcare",
+    "Neurology"
+  ],
+  "impact_potential": {
+    "impact_thesis": "Providing a safer, more effective therapy for drug-resistant epilepsy will markedly improve patient outcomes and reduce healthcare burden globally.",
+    "primary_impact_areas": [
+      "Health & Well-being"
+    ],
+    "alignment_with_sdgs": [
+      "SDG 3 – Good Health and Well-being"
+    ],
+    "potential_scale_of_impact": "Global; addresses a market projected at >USD 19 billion by 2030."
+  },
+  "mentorship_needs": {
+    "business_strategy": {
+      "need_level": "critical",
+      "specific_areas": [
+        "Commercialisation pathway design",
+        "Market valuation & positioning",
+        "General business management"
+      ]
+    },
+    "technical_expertise": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Clinical trial design",
+        "Regulatory affairs (TGA / FDA / EMA)",
+        "CMC and GMP manufacturing planning"
+      ]
+    },
+    "market_access": {
+      "need_level": "high",
+      "specific_areas": [
+        "Introductions to pharmaceutical partners",
+        "Connections within epilepsy specialist networks"
+      ]
+    },
+    "fundraising": {
+      "need_level": "critical",
+      "specific_areas": [
+        "Seed and Series-A biotech fundraising",
+        "Grant and non-dilutive funding opportunities",
+        "Negotiating licensing deals"
+      ]
+    },
+    "team_building": {
+      "need_level": "high",
+      "specific_areas": [
+        "Recruiting experienced biotech executives",
+        "Building cross-functional drug development teams"
+      ]
+    },
+    "regulatory_compliance": {
+      "need_level": "high",
+      "specific_areas": [
+        "IND/CTA preparation",
+        "Ethics and clinical governance"
+      ]
+    }
+  },
+  "support_requirements": {
+    "introductions_needed": [
+      "Biotech investors specialised in CNS disorders",
+      "Business development leads at major pharma companies",
+      "Regulatory consultants with epilepsy experience"
+    ],
+    "resources_needed": [
+      "Funding for IND-enabling studies",
+      "Access to GMP manufacturing partners",
+      "Commercialisation mentoring resources"
+    ],
+    "key_challenges": [
+      "Navigating drug commercialisation pathways",
+      "Securing sufficient capital for clinical development",
+      "Addressing regulatory requirements",
+      "Building an experienced executive team"
+    ],
+    "preferred_mentor_attributes": [
+      "Previous success commercialising CNS therapeutics",
+      "Experience with licensing transactions",
+      "Strong network in global pharma"
+    ],
+    "mentorship_frequency": "monthly",
+    "mentorship_duration": "medium-term (3-6 months)"
+  },
+  "university_connection": {
+    "connection_type": "research-spinout",
+    "university_resources_utilized": [
+      "University IP & commercialisation office",
+      "Faculty of Medicine and Health research facilities",
+      "Inventor-Mentor Programme"
+    ],
+    "university_stakeholders": [
+      "Faculty of Medicine and Health",
+      "School of Pharmacy",
+      "Commercial Development & Industry Partnerships (CDIP) office"
+    ]
+  },
+  "id": "Novel_Anti-Epileptic_Drug_Candidate_(name_TBD)"
+}

@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "venture_name": "GreenTech Innovations",
+    "document_type": "venture_profile",
+    "date_prepared": "2025-01-15",
+    "prepared_by": "Investment Manager"
+  },
+  "one_line_pitch": "Revolutionary solar panel technology that increases efficiency by 40% while reducing costs",
+  "problem_statement": "Current solar panels are inefficient and expensive, limiting widespread adoption of renewable energy",
+  "solution_overview": "Our proprietary perovskite-silicon tandem cells achieve 35% efficiency compared to 20% for traditional panels, while our manufacturing process reduces production costs by 30%",
+  "technology_summary": {
+    "core_technology": "Perovskite-silicon tandem solar cells",
+    "ip_status": "3 patents filed, 1 granted",
+    "development_stage": "Pilot production",
+    "key_innovations": ["Perovskite layer optimization", "Anti-degradation coating", "Scalable manufacturing process"]
+  },
+  "market_opportunity": {
+    "target_market_size": "$150B global solar panel market",
+    "target_customers": ["Utility companies", "Commercial building owners", "Residential installers"],
+    "competitive_landscape": "Traditional silicon panel manufacturers lack our efficiency breakthrough",
+    "revenue_model": "Direct sales to installers and licensing to manufacturers"
+  }
+}
+

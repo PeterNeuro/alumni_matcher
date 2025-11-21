@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "venture_name": "Interference Cancellation",
+    "document_type": "alumni_matching_profile",
+    "date_prepared": "2025-07-17",
+    "prepared_by": "o3 Reasoning Model Profile Creator",
+    "analysis_version": "3.0",
+    "processing_model": "o3",
+    "content_length_processed": 919,
+    "original_content_length": 919,
+    "reasoning_model_used": true,
+    "source_documents": [
+      "Commercial_Opportunity_Summary_-_Interference_Cancellation.docx"
+    ],
+    "document_count": 1,
+    "validation_status": "passed",
+    "o3_reasoning_used": true,
+    "schema_compliance": "alumni_matching_v3"
+  },
+  "one_line_pitch": "Unknown – detailed pitch not provided in source documentation.",
+  "problem_statement": "Unknown – specific problem description not provided in source documentation.",
+  "solution_overview": "Development of an interference-cancellation technology (exact technical approach and application domains not detailed in source).",
+  "technology_summary": {
+    "core_technology": "Interference-cancellation methodology (technical specifics not disclosed).",
+    "ip_status": "Patent/IP filing in progress with the Commercialisation Office.",
+    "development_stage": "concept",
+    "trl_level": "Unknown",
+    "key_innovations": []
+  },
+  "market_opportunity": {
+    "target_market_size": "Unknown – market sizing data not provided.",
+    "target_customers": [],
+    "competitive_landscape": "Competitors section listed but no details supplied.",
+    "go_to_market_strategy": "Unknown",
+    "revenue_model": "Unknown"
+  },
+  "team_composition": {
+    "founders": [],
+    "key_team_gaps": [
+      "Founding team details not yet specified – need clarity on technical lead, commercial lead and operations.",
+      "Roles to be hired once spin-out is formed (unspecified)."
+    ],
+    "advisors": []
+  },
+  "current_stage": {
+    "funding_status": "Funding to date not disclosed (template references grants but no amounts listed).",
+    "current_runway": "Unknown",
+    "key_milestones_achieved": [],
+    "upcoming_milestones": [
+      "Define product roadmap.",
+      "Complete IP filing.",
+      "Establish business model.",
+      "Secure initial funding."
+    ],
+    "traction_metrics": []
+  },
+  "industry_sectors": [],
+  "impact_potential": {
+    "impact_thesis": "Potential to improve signal quality and reliability through interference cancellation (exact societal or environmental impacts not articulated).",
+    "primary_impact_areas": [],
+    "alignment_with_sdgs": [],
+    "potential_scale_of_impact": "Unknown"
+  },
+  "mentorship_needs": {
+    "business_strategy": {
+      "need_level": "high",
+      "specific_areas": [
+        "Defining customer segments",
+        "Developing product-market fit",
+        "Spin-out structuring"
+      ]
+    },
+    "technical_expertise": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Signal processing / interference cancellation applications"
+      ]
+    },
+    "market_access": {
+      "need_level": "high",
+      "specific_areas": [
+        "Introductions to early adopter industries once identified"
+      ]
+    },
+    "fundraising": {
+      "need_level": "high",
+      "specific_areas": [
+        "Grant applications",
+        "Seed investment strategy"
+      ]
+    },
+    "team_building": {
+      "need_level": "medium",
+      "specific_areas": [
+        "Hiring first FTEs",
+        "Board/advisory formation"
+      ]
+    },
+    "regulatory_compliance": {
+      "need_level": "low",
+      "specific_areas": []
+    }
+  },
+  "support_requirements": {
+    "introductions_needed": [],
+    "resources_needed": [],
+    "key_challenges": [
+      "Lack of detailed market analysis",
+      "Undefined go-to-market strategy",
+      "No confirmed founding team structure"
+    ],
+    "preferred_mentor_attributes": [
+      "Experience commercialising university spin-outs",
+      "Background in communications or signal-processing technologies"
+    ],
+    "mentorship_frequency": "monthly",
+    "mentorship_duration": "medium-term (3-6 months)"
+  },
+  "university_connection": {
+    "connection_type": "research-spinout",
+    "university_resources_utilized": [
+      "Commercialisation Office"
+    ],
+    "university_stakeholders": []
+  },
+  "id": "Interference_Cancellation"
+}
